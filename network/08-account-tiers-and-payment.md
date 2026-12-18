@@ -89,11 +89,10 @@ In Festlandchina zeigt die Seite nach „Zahlung bestätigen“ zuerst „Weiter
 - Mit Punkten können Sie auch monatsweise (30 Tage) oder jahresweise (365 Tage) verlängern, allerdings ohne Rabatt.
 - Für wen es sich lohnt: Wer den Dienst nur zehn oder so Tage im Monat braucht oder nur wenige Tage vor einer Reise nach China. Wer täglich verbindet, fährt mit dem Monatsabo günstiger; im Tarif Basis lohnt sich ab mehr als 14 Tagen im Monat das Monatsabo.
 
-## Gratistest, Einladungsbonus und Laufzeit beim Routerkauf
+## Gratistest und Einladungsbonus
 
 - Gratistest: Nach der Registrierung auf der Startseite anfordern, keine Kreditkarte nötig; ein Testcode kommt per E-Mail, Sie geben den 6-stelligen Code ein und aktivieren; einmal pro Konto, 30 Minuten; während des Tests lässt sich kein Router nutzen.
 - Einladung: Registriert sich ein Freund über Ihren Empfehlungslink und zahlt zum ersten Mal, erhalten Sie und Ihr Freund je 15 Punkte direkt auf das Punktekonto – in jedem Tarif gleich und ohne Begrenzung der Personenzahl. Der Tarif Basis verbraucht 1 Punkt pro Tag, 15 Punkte entsprechen also etwa 15 Tagen; Sie können damit tageweise verlängern.
-- Die beim Routerkauf enthaltene Laufzeit (Modelle mit 2 Jahren) wird umgekehrt proportional zum Preis umgerechnet, der Gegenwert ist also in jedem Tarif derselbe: Basis 2 Jahre, Standard 12 Monate, Pro 6 Monate, Elite 3 Monate, Unternehmen 1 Monat; Ultimate erhält keine zusätzliche Laufzeit.
 
 ## Nach Ablauf
 
