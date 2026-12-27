@@ -6,7 +6,7 @@ Der Router-Zugang wird über die Hardwareadresse (MAC) an das Konto gebunden: Me
 
 ## Regeln
 
-- So viele Router lassen sich je nach Tarif mit einem Konto verknüpfen: Basis 1, Standard 2, Pro 3, Elite 4, Unternehmen 5, Ultimate 6. Ist das Limit nicht erreicht, wird ein neuer Router bei der ersten Verbindung automatisch verknüpft.
+- So viele Router lassen sich je nach Tarif mit einem Konto verknüpfen: Persönlich 1, Familie 2, Unternehmen 3, Ultimate 4. Ist das Limit nicht erreicht, wird ein neuer Router bei der ersten Verbindung automatisch verknüpft.
 - Umgekehrt gibt es keine Einschränkung: Derselbe Router kann nacheinander von mehreren Konten genutzt werden (etwa wenn sich Familienmitglieder mit verschiedenen Konten anmelden).
 - Clients wie Smartphones und Computer sind davon nicht betroffen; bei ihnen zählt nur, wie viele Geräte gleichzeitig online sind.
 
@@ -22,4 +22,4 @@ Ist der alte Router defekt oder nicht zur Hand, heben Sie die Bindung einfach au
 Ein „Bindungskonflikt“ bedeutet meist, dass das Router-Limit erreicht ist: Heben Sie unter „Router“ die Verknüpfung eines nicht mehr genutzten Routers auf oder stufen Sie den Tarif hoch.
 
 ---
-Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-05)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-05) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Basis) – ein dauerhaftes Angebot
+Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-05)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-05) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Persönlich) – ein dauerhaftes Angebot
