@@ -9,7 +9,7 @@ Diese Anleitung richtet sich an alle, die bereits einen Router besitzen, dessen 
 ## Bevor Sie anfangen
 
 - **Prüfen Sie, ob Ihr Modell unterstützt wird.** Melden Sie sich an, öffnen Sie den Bereich **Router** und suchen Sie Ihr Modell nach Hersteller. Auch die Hardware-Revision hinter dem Modellnamen (v1, v2 usw.) muss übereinstimmen.
-- **Ihr Konto muss aktiv sein.** Alle sechs bezahlten Tarife können einen Router nutzen (der Gratistest nicht).
+- **Ihr Konto muss aktiv sein.** Alle vier bezahlten Tarife können einen Router nutzen (der Gratistest nicht).
 - **Legen Sie ein Netzwerkkabel bereit.** Der WAN-Port des Routers kommt an Ihr Modem bzw. den vorgeschalteten Router. Beim Flashen verbinden Sie am besten auch den Computer per Kabel mit dem Router; das ist zuverlässiger als WLAN.
 - **Sichern Sie die Original-Firmware.** Laden Sie die Original-Firmware Ihres Modells von der Herstellerseite herunter, falls Sie einmal zurückwechseln wollen.
 
@@ -84,7 +84,7 @@ Ob die Verbindung steht, prüfen Sie, indem Sie auf einem Gerät am Router eine 
 
 ## Einen alten Router durch einen neuen ersetzen
 
-Mit einem Konto können Sie je nach Tarif 1 bis 6 Router verknüpfen (Basis 1, jeder höhere Tarif einen mehr). Ist das Limit nicht erreicht, **verbindet sich** ein neuer Router **automatisch** und wird verknüpft, ohne dass Sie etwas aufheben müssen. Ist es erreicht und Sie wollen einen neuen Router nutzen:
+Mit einem Konto können Sie je nach Tarif 1 bis 4 Router verknüpfen (Persönlich 1, jeder höhere Tarif einen mehr). Ist das Limit nicht erreicht, **verbindet sich** ein neuer Router **automatisch** und wird verknüpft, ohne dass Sie etwas aufheben müssen. Ist es erreicht und Sie wollen einen neuen Router nutzen:
 
 1. Melden Sie sich an und öffnen Sie den Bereich **Router**; unter der Überschrift „Firmware bauen“ steht die Liste der verknüpften Router (mit dem Zähler „x / y Router“), je Router eine Zeile mit Modell und MAC-Endung.
 2. Klicken Sie am Ende der Zeile des nicht mehr genutzten Routers auf **Verknüpfung aufheben**. Das geht auch, wenn der alte Router defekt oder nicht zur Hand ist.
@@ -124,11 +124,11 @@ Die meisten Router haben einen Wiederherstellungsmodus: Stromstecker ziehen, Res
 
 **Kann ich zur Original-Firmware zurück?** Ja. Laden Sie die Original-Firmware über den Wiederherstellungsmodus hoch, wie unter „Wenn beim Flashen etwas schiefgeht“ beschrieben.
 
-**Kann ich mit einem Konto zwei Router nutzen?** Ab Standard ja (Basis erlaubt nur 1 Router): Bauen Sie im Bereich Router eine Firmware für das Modell des zweiten Routers und flashen Sie sie; bei der ersten Verbindung wird er automatisch verknüpft.
+**Kann ich mit einem Konto zwei Router nutzen?** Ab Standard ja (Persönlich erlaubt nur 1 Router): Bauen Sie im Bereich Router eine Firmware für das Modell des zweiten Routers und flashen Sie sie; bei der ersten Verbindung wird er automatisch verknüpft.
 
 **Brauche ich einen neuen Build, wenn ich das Konto wechsle?** Nein. Melden Sie sich auf der Verwaltungsseite ab und mit dem neuen Konto an.
 
 **Muss ich für künftige Updates neu flashen?** Normale Updates holt sich der Router selbst; Sie müssen nichts tun. Nur bei einer neuen Hauptversion ist ein neuer Build und einmaliges Flashen der sysupgrade-Datei nötig – die Website kündigt das dann an.
 
 ---
-Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-02)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-02) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Basis) – dauerhaft gültig
+Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-02)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-02) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Persönlich) – dauerhaft gültig

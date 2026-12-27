@@ -39,11 +39,11 @@ Nur ein Hauptversions-Upgrade der gesamten Firmware erfordert das Flashen der sy
 
 ## Häufige Fragen
 
-**Kann ich im Tarif Basis einen Router nutzen?** Ja. Alle sechs bezahlten Tarife unterstützen Router, ungedrosselt, ein Tarifwechsel ist nicht nötig; Basis erlaubt 1 Router, für mehr stufen Sie hoch.
+**Kann ich im Tarif Persönlich einen Router nutzen?** Ja. Alle vier bezahlten Tarife unterstützen Router, ungedrosselt, ein Tarifwechsel ist nicht nötig; Persönlich erlaubt 1 Router, für mehr stufen Sie hoch.
 
 **Wie viele Geräteplätze belegt der Router?** Einen; die Geräte dahinter werden nicht mitgezählt.
 
 **Hat die Firmware eine Hintertür?** Sie wird aus OpenWrt kompiliert; hinzugefügt sind nur die Komponente, die sich mit dem VPN verbindet, und die Split-Routing-Regeln. Das VPN protokolliert für die Abrechnung nur Verbindungsdauer und Gesamtdatenvolumen.
 
 ---
-Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-08)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-08) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Basis) – dauerhaft gültig
+Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-08)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-08) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Persönlich) – dauerhaft gültig

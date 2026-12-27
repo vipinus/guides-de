@@ -2,7 +2,7 @@
 
 > Version auf der Website (ausführlicher): https://www.leotun.com/de/guides/router?utm_source=github&utm_content=router-07
 
-Der Router löst das Problem „zu viele Geräte, und auf manchen lässt sich kein Client installieren“: Das VPN wird einmal auf dem Router eingerichtet, und Fernseher, Spielkonsole, smarter Lautsprecher und das Smartphone älterer Angehöriger laufen automatisch darüber, ohne dass etwas installiert werden muss. Sie brauchen nur einen Router, der sich flashen lässt, und zehn Minuten fürs Flashen. **Alle sechs bezahlten Tarife können Router nutzen, je nach Tarif 1 bis 6.**
+Der Router löst das Problem „zu viele Geräte, und auf manchen lässt sich kein Client installieren“: Das VPN wird einmal auf dem Router eingerichtet, und Fernseher, Spielkonsole, smarter Lautsprecher und das Smartphone älterer Angehöriger laufen automatisch darüber, ohne dass etwas installiert werden muss. Sie brauchen nur einen Router, der sich flashen lässt, und zehn Minuten fürs Flashen. **Alle vier bezahlten Tarife können Router nutzen, je nach Tarif 1 bis 4.**
 
 ## Wann sich ein Router lohnt und wann nicht
 
@@ -61,11 +61,11 @@ Wann nicht: Brauchen Sie unterwegs zwei Kabelanschlüsse, nehmen Sie den GL-AXT1
 
 ## Häufige Fragen
 
-**Zählt der Router als ein Gerät?** Jeder Router belegt einen Platz im Konto (je nach Tarif: Basis 2, Standard 4, Pro 8, Elite 16, Unternehmen 32, Ultimate 64 Geräte gleichzeitig online), die Geräte dahinter werden nicht extra gezählt.
+**Zählt der Router als ein Gerät?** Jeder Router belegt einen Platz im Konto (je nach Tarif: Persönlich 2, Familie 4, Unternehmen 8, Ultimate 16 Geräte gleichzeitig online), die Geräte dahinter werden nicht extra gezählt.
 
 **Kann ich damit im Ausland Videos aus China sehen?** Ja, wählen Sie als Leitung die Region China. Der Router holt das ganze lokale Netz ins VPN, und IPv6 und DNS der Geräte kommen nicht nach außen, sodass Meldungen über „Urheberrechtsbeschränkungen“ seltener erscheinen als bei einem Smartphone, das sich allein verbindet. Siehe [06](06-unlock-chinese-video-with-router.md).
 
 **Hat die Firmware eine Hintertür?** Sie wird aus OpenWrt kompiliert; hinzugefügt sind nur die Komponente, die sich mit dem VPN verbindet, und die Split-Routing-Regeln. Das VPN protokolliert für die Abrechnung nur Verbindungsdauer und Gesamtdatenvolumen, nicht, was Sie aufrufen.
 
 ---
-Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-07)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-07) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Basis) – ein dauerhaftes Angebot
+Zusammengestellt vom [LeoTun](https://www.leotun.com/de?utm_source=github&utm_content=router-07)-Team · Fragen? Siehe die [Kontaktseite](https://www.leotun.com/de/contact?utm_source=github&utm_content=router-07) (Gruppen, E-Mail und Support sind dort aufgeführt) · Registrieren Sie sich für einen 30-minütigen Gratistest; laden Sie einen Freund ein, der bezahlt, erhalten Sie beide je 15 Punkte (etwa 15 Tage im Tarif Persönlich) – ein dauerhaftes Angebot
